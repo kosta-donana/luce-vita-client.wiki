@@ -15,7 +15,7 @@
 - 기술 스택
   - **FE**에서는 `React`, `React Router`, `TypeScript`, `tailwindcss`, `Zustand`들을 사용하였음.
   - **BE**에서는 `supabase`, `Node.js`, `TypeScript`, `Express`들을 사용하였음.
-  - 배포 과정에서는 `??(FE)` 및 `??(BE)`를 이용하였음.
+  - 배포 과정에서는 `Vercel`을 이용하였음.
 
 - 기능 목록
   - 여행 지역, 기간, 총 예산 등록
